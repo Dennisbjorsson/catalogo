@@ -1,8 +1,4 @@
+import { createRoot } from "react-dom/client";
+import App from "./App.jsx";
 
-import { createRoot } from 'react-dom/client'
-
-import Cards from './App.jsx'
-
-const root= document.getElementById('root');
-
-createRoot(root).render( <Cards/>);
+createRoot(document.getElementById("root")).render(<App />);

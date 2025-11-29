@@ -1,0 +1,27 @@
+.form-produto {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  max-width: 300px;
+  margin-top: 20px;
+}
+
+.form-produto input {
+  padding: 8px;
+  border: 1px solid #aaa;
+  border-radius: 6px;
+}
+
+.form-produto button {
+  padding: 10px;
+  border: none;
+  cursor: pointer;
+  background-color: #007bff;
+  color: white;
+  border-radius: 6px;
+  transition: 0.3s;
+}
+
+.form-produto button:hover {
+  background-color: rgb(35, 124, 12);
+}

@@ -1,0 +1,17 @@
+.card-produto {
+  width: 200px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  padding: 10px;
+  transition: 0.3s;
+}
+
+.card-produto:hover {
+  box-shadow: 0px 0px 10px #aaa;
+}
+
+.card-imagem {
+  width: 100%;
+  border-radius: 6px;
+  margin-bottom: 10px;
+}
